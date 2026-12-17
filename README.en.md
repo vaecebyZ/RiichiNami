@@ -30,6 +30,7 @@
 - **Offline AI Tile Recognition**
   - Real-time camera capture powered by **CameraX**
   - Runs a **YOLO26n** model (`yolo26n-bvn.onnx`) locally on-device using **ONNX Runtime**—no internet connection required—to recognize Manzu, Pinzu, Souzu, and Honor tiles, with support for marking Red Fives (Akadora)
+  - > **⚠️ Important Notice**: The included YOLO tile recognition model was trained exclusively on **Taiyo Chemicals (大洋化学) AMOS Smart 28mm** mahjong tiles. Using tiles of other brands, fonts, or sizes may result in reduced recognition accuracy. Since the author only owns this single physical set, please collect your own dataset and fine-tune the model if you need support for other mahjong tile sets.
 - **Scoring & Settlement Engine**
   - Pure Kotlin core engine implementing shanten calculation, meld decomposition, yaku detection, fu/han calculation, and Ron/Tsumo point distribution
 - **Yaku Encyclopedia**
