@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="icons/logo.svg" alt="Richinami Logo" width="128" height="128" />
-  <h1>Richinami（嶋）</h1>
+  <img src="icons/logo.svg" alt="RiichiNami Logo" width="128" height="128" />
+  <h1>RiichiNami（嶋）</h1>
   <p>面向线下立直麻将对局的原生 Android 辅助工具</p>
   <p>
     <strong>简体中文</strong> |
@@ -15,7 +15,7 @@
 >
 > 项目中包含的部分背景音乐（BGM）与语音/音效素材版权归 **雀魂（Cat Food Studio / 猫粮工作室）** 所有，相关素材仅作学习交流与非盈利演示用途；如涉及版权问题，请联系仓库维护者及时删除。
 
-**Richinami** 是一款面向线下立直麻将（日麻）对局的原生 Android 辅助工具，集成了**对局计分罗盘、CameraX 拍照 AI 识牌、役种算点结算、役种图鉴与沉浸式音效**等功能。
+**RiichiNami** 是一款面向线下立直麻将（日麻）对局的原生 Android 辅助工具，集成了**对局计分罗盘、CameraX 拍照 AI 识牌、役种算点结算、役种图鉴与沉浸式音效**等功能。
 
 ---
 

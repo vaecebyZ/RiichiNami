@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="icons/logo.svg" alt="Richinami Logo" width="128" height="128" />
-  <h1>Richinami (嶋)</h1>
+  <img src="icons/logo.svg" alt="RiichiNami Logo" width="128" height="128" />
+  <h1>RiichiNami (嶋)</h1>
   <p>A Native Android Companion App for Tabletop Riichi Mahjong</p>
   <p>
     <a href="README.md">简体中文</a> |
@@ -15,7 +15,7 @@
 >
 > Some background music (BGM), voice lines, and sound effects (SFX) included in this project are copyrighted by **Mahjong Soul (Cat Food Studio)**. These assets are used solely for non-profit educational and demonstration purposes. If you are a copyright holder and wish to have any assets removed, please contact the repository maintainer.
 
-**Richinami** is a native Android companion app designed for offline tabletop Riichi (Japanese) Mahjong games. It integrates a **match score compass, offline AI tile recognition via CameraX + ONNX Runtime, a full Yaku/Fu/Han scoring engine, a Yaku encyclopedia, and immersive audio feedback**.
+**RiichiNami** is a native Android companion app designed for offline tabletop Riichi (Japanese) Mahjong games. It integrates a **match score compass, offline AI tile recognition via CameraX + ONNX Runtime, a full Yaku/Fu/Han scoring engine, a Yaku encyclopedia, and immersive audio feedback**.
 
 ---
 

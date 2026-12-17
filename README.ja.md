@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="icons/logo.svg" alt="Richinami Logo" width="128" height="128" />
-  <h1>Richinami（嶋）</h1>
+  <img src="icons/logo.svg" alt="RiichiNami Logo" width="128" height="128" />
+  <h1>RiichiNami（嶋）</h1>
   <p>リアル対局向けのネイティブ Android リーチ麻雀サポートアプリ</p>
   <p>
     <a href="README.md">简体中文</a> |
@@ -15,7 +15,7 @@
 >
 > 本プロジェクトに含まれる一部の BGM・音声・効果音素材の著作権は **雀魂（Cat Food Studio）** に帰属します。これらの素材は非営利の学習・デモ用途のみに使用しており、権利上の問題がある場合は速やかに削除いたしますのでご連絡ください。
 
-**Richinami** は、オフラインのリーチ麻雀（日本麻雀）対局をサポートするネイティブ Android アプリです。**対局点数コンパス、CameraX による AI 牌認識、役・符・飜の自動計算、役一覧図鑑、臨場感のあるサウンド演出**などを備えています。
+**RiichiNami** は、オフラインのリーチ麻雀（日本麻雀）対局をサポートするネイティブ Android アプリです。**対局点数コンパス、CameraX による AI 牌認識、役・符・飜の自動計算、役一覧図鑑、臨場感のあるサウンド演出**などを備えています。
 
 ---
 
